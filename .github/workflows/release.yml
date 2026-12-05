@@ -45,7 +45,7 @@ jobs:
       # //registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}, which is pointless
       # under trusted publishing and can shadow the OIDC credential when the
       # variable is unset. npmjs.org is the default registry anyway.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           cache: pnpm
@@ -167,7 +167,7 @@ jobs:
       # Node 24 for npm 11.19.1. See the note in `gates`: trusted publishing
       # needs npm 11.5.1+ and staged publishing needs 11.15.0+, and Node 22
       # ships 10.9.9. No registry-url, for the same reason as there.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
 
